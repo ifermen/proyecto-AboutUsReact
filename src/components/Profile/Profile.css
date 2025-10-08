@@ -1,0 +1,42 @@
+.profile {
+  padding: 2em;
+  display: flex;
+  gap:10px;
+  background-color: black;
+  border-radius: 200px 20px 20px 200px;
+}
+
+.profile .imgCard{
+  border-radius: 50%;
+  width: 200px;
+}
+
+.profile .cardBody{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 400px;
+}
+
+.profile .cardBody h2{
+  margin: 0;
+  font-size: 2em;
+}
+
+.profile .skills{
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  justify-content: center;
+}
+
+.profile .pill{
+  font-size: small;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 10px;
+  padding-right: 10px;
+  background-color: #646cff;
+  color: white;
+  border-radius: 50px;
+}
